@@ -1,6 +1,7 @@
 using System.Configuration;
 using System.Data.SqlClient;
 using System.Windows.Forms;
+using System;
 
 namespace reciption2
 {
@@ -13,17 +14,14 @@ namespace reciption2
         public Form1()
         {
             InitializeComponent();
+            LoadPage(new MainPage(this));
 
 
-            //connect = new SqlConnection("Data Source=localhost;" +
-            //  "Initial Catalog=ARFMS;" +
-            //  "Integrated Security=True;");
+            //string connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
+            //connect = new SqlConnection(connStr);
+            //connect.Open();
 
-            string connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
-            connect = new SqlConnection(connStr);
-            connect.Open();
 
-            
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -31,19 +29,32 @@ namespace reciption2
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        public void LoadPage(UserControl page)
+        {
+            panel1.Controls.Clear();
+            page.Dock = DockStyle.Fill;
+            panel1.Controls.Add(page);
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
         {
 
-            SqlCommand cmd = new SqlCommand("SELECT name FROM sys.tables", connect);
-            using (SqlDataReader reader = cmd.ExecuteReader())
-            {
-                while (reader.Read())
-                {
-                    //MessageBox.Show(reader.GetString(0));
-                    listView1.Items.Add(reader.GetString(0));
-
-                }
-            }
         }
+
+        //private void button1_Click(object sender, EventArgs e)
+        //{
+
+
+        //    SqlCommand cmd = new SqlCommand("SELECT * FROM users", connect);
+        //    using (SqlDataReader reader = cmd.ExecuteReader())
+        //    {
+        //        while (reader.Read())
+        //        {
+        //MessageBox.Show("hi");
+            //            listView1.Items.Add(reader.GetValue(1).ToString());
+
+            //        }
+            //    }
+        //}
     }
 }
