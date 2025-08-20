@@ -28,24 +28,14 @@ namespace reciption2
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
-        {
-            _parentForm.LoadPage(new rManageStudents(_parentForm));
-        }
-
-        private void button2_Click(object sender, EventArgs e)
-        {
-            //_parentForm.LoadPage(new Page2(_parentForm));
-        }
-
-        private void button3_Click(object sender, EventArgs e)
-        {
-            //_parentForm.LoadPage(new Page3(_parentForm));
-        }
-
         private void button4_Click(object sender, EventArgs e)
         {
             _parentForm.LoadPage(new rManageStudents(_parentForm));
+        }
+
+        private void bookingbtn_Click(object sender, EventArgs e)
+        {
+            _parentForm.LoadPage(new Booking(_parentForm));
         }
     }
 }
