@@ -37,5 +37,10 @@ namespace reciption2
         {
             _parentForm.LoadPage(new Booking(_parentForm));
         }
+
+        private void Feedback_Click(object sender, EventArgs e)
+        {
+            _parentForm.LoadPage(new feedBack(_parentForm));
+        }
     }
 }

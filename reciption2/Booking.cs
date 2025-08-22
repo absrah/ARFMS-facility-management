@@ -51,18 +51,9 @@ namespace reciption2
             {
                 ListViewItem selectedItem = listView1.SelectedItems[0];
                 string bookingID = selectedItem.SubItems[0].Text;
-                string studentName = selectedItem.SubItems[1].Text;
-                string facilityName = selectedItem.SubItems[2].Text;
                 string bookingStatus = selectedItem.SubItems[3].Text;
                 string paymentStatus = selectedItem.SubItems[4].Text;
-                //MessageBox.Show($"Booking ID: {bookingID}\n" +
-                //                $"Student Name: {studentName}\n" +
-                //                $"Facility Name: {facilityName}\n" +
-                //                $"Booking Status: {bookingStatus}\n" +
-                //                $"Payment Status: {paymentStatus}",
-                //                "Booking Details",
-                //                MessageBoxButtons.OK,
-                //                MessageBoxIcon.Information);
+
 
                 // to differ update combo from user and from listbox
                 changedFromList = 1;
@@ -231,7 +222,7 @@ namespace reciption2
             }
 
             // order:
-            string order = "";
+            string order = "b.bookingDate DESC, b.bookingID DESC ";
             if (comboBox1.SelectedIndex == 0)
             {
                 // order by ID (DESC)

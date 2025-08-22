@@ -38,7 +38,6 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(800, 450);
             panel1.TabIndex = 0;
-            panel1.Paint += panel1_Paint;
             // 
             // Form1
             // 
@@ -47,8 +46,7 @@
             ClientSize = new Size(800, 450);
             Controls.Add(panel1);
             Name = "Form1";
-            Text = "Form1";
-            Load += Form1_Load;
+            Text = "Receptoin";
             ResumeLayout(false);
         }
 

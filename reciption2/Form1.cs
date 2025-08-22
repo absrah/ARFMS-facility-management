@@ -15,18 +15,6 @@ namespace reciption2
         {
             InitializeComponent();
             LoadPage(new MainPage(this));
-
-
-            //string connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
-            //connect = new SqlConnection(connStr);
-            //connect.Open();
-
-
-        }
-
-        private void Form1_Load(object sender, EventArgs e)
-        {
-
         }
 
         public void LoadPage(UserControl page)
@@ -36,25 +24,6 @@ namespace reciption2
             panel1.Controls.Add(page);
         }
 
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
 
-        }
-
-        //private void button1_Click(object sender, EventArgs e)
-        //{
-
-
-        //    SqlCommand cmd = new SqlCommand("SELECT * FROM users", connect);
-        //    using (SqlDataReader reader = cmd.ExecuteReader())
-        //    {
-        //        while (reader.Read())
-        //        {
-        //MessageBox.Show("hi");
-            //            listView1.Items.Add(reader.GetValue(1).ToString());
-
-            //        }
-            //    }
-        //}
     }
 }
