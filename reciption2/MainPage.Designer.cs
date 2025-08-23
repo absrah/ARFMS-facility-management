@@ -111,7 +111,6 @@
             Controls.Add(button4);
             Name = "MainPage";
             Size = new Size(816, 489);
-            Load += UserControl1_Load;
             ResumeLayout(false);
             PerformLayout();
         }

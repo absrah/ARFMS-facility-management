@@ -18,15 +18,6 @@ namespace reciption2
             InitializeComponent();
             _parentForm = parentForm;
         }
-        public MainPage()
-        {
-            InitializeComponent();
-        }
-
-        private void UserControl1_Load(object sender, EventArgs e)
-        {
-
-        }
 
         private void button4_Click(object sender, EventArgs e)
         {

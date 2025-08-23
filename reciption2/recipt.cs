@@ -18,23 +18,11 @@ namespace reciption2
         SqlConnection connect;
         SqlCommand cmd;
 
-        //string bookingDateVar;
-        //string usernameVar;
-        //string phoneVar;
-        //string emailVar;
-        //string facilityNameVar;
-        //string AmountPaidVar;
         string bookingIDVar;
         public recipt(string bookingID)
         {
             InitializeComponent();
 
-            //this.bookingDateVar = bookingDate;
-            //this.usernameVar = username;
-            //this.phoneVar = phone;
-            //this.emailVar = email;
-            //this.facilityNameVar = facilityName;
-            //this.AmountPaidVar = amountPaid;
             this.bookingIDVar = bookingID;
 
             string connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
@@ -66,7 +54,7 @@ namespace reciption2
                     ID.Text = reader.GetValue(6).ToString();
                 }
             }
-            connect.Close(); // TODO
+            connect.Close();
         }
     }
 }

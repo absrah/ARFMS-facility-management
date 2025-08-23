@@ -8,9 +8,6 @@ namespace reciption2
     public partial class Form1 : Form
     {
 
-        SqlConnection connect;
-
-
         public Form1()
         {
             InitializeComponent();
@@ -23,7 +20,5 @@ namespace reciption2
             page.Dock = DockStyle.Fill;
             panel1.Controls.Add(page);
         }
-
-
     }
 }
