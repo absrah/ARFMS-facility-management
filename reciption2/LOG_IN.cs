@@ -1,4 +1,5 @@
-﻿using Microsoft.VisualBasic.ApplicationServices;
+﻿using Maintainance;
+using Microsoft.VisualBasic.ApplicationServices;
 using StudentRole;
 using System;
 using System.Collections.Generic;
@@ -59,15 +60,15 @@ namespace reciption2
 
                         if (role.Equals("Manager"))
                         {
-                            MessageBox.Show(" Welcome, " + role + " hi ", "Success");
+                            _parentForm.LoadPage(new Manager_assignment_.ManagerDashboard(_parentForm));
                         }
                         else if (role.Equals("Reception"))
                         {
-                            _parentForm.LoadPage(new MainPage(_parentForm));
+                            _parentForm.LoadPage(new MainPage(_parentForm, username));
                         }
                         else if (role.Equals("Maintenance"))
                         {
-                            MessageBox.Show(" Welcome, " + role, "Success");
+                            _parentForm.LoadPage(new MaintainanceDashboard(_parentForm, userID));
                         }
                         else if (role.Equals("Student"))
                         {

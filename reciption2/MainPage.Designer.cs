@@ -111,6 +111,7 @@
             Controls.Add(button4);
             Name = "MainPage";
             Size = new Size(816, 489);
+            Load += MainPage_Load;
             ResumeLayout(false);
             PerformLayout();
         }

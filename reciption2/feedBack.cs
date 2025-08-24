@@ -17,8 +17,9 @@ namespace reciption2
         SqlConnection connect;
         SqlCommand cmd;
         private Form1 _parentForm;
+        private string _username;
 
-        public feedBack(Form1 parentForm)
+        public feedBack(Form1 parentForm, string username)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -26,6 +27,7 @@ namespace reciption2
             string connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
             connect = new SqlConnection(connStr);
             connect.Open();
+            this._username = username;
         }
 
         private void feedBack_Load(object sender, EventArgs e)
@@ -144,7 +146,7 @@ namespace reciption2
 
         private void button1_Click(object sender, EventArgs e)
         {
-            _parentForm.LoadPage(new MainPage(_parentForm));
+            _parentForm.LoadPage(new MainPage(_parentForm, _username));
         }
 
     }
