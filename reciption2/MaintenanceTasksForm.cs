@@ -9,7 +9,7 @@ namespace Maintainance
 {
     public partial class MaintenanceTasksForm : UserControl
     {
-        private reciption2.Form1 _parentPage;
+        private ARFMS.Form1 _parentPage;
 
         // Connection string with safe fallback
         private readonly string _connStr = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
@@ -23,7 +23,7 @@ namespace Maintainance
         // Debounced reload for search typing
         private System.Windows.Forms.Timer _searchTimer;
 
-        public MaintenanceTasksForm(reciption2.Form1 parentPage, int currentUserId)
+        public MaintenanceTasksForm(ARFMS.Form1 parentPage, int currentUserId)
         {
             InitializeComponent();
             _parentPage = parentPage;

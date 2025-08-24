@@ -3,7 +3,7 @@ using System.Data.SqlClient;
 using System.Windows.Forms;
 using System;
 
-namespace reciption2
+namespace ARFMS
 {
     public partial class Form1 : Form
     {

@@ -14,7 +14,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
-namespace reciption2
+namespace ARFMS
 {
     public partial class LOG_IN : UserControl
     {
@@ -64,11 +64,11 @@ namespace reciption2
                         }
                         else if (role.Equals("Reception"))
                         {
-                            _parentForm.LoadPage(new MainPage(_parentForm, username));
+                            _parentForm.LoadPage(new reciption2.reciptionDashboard(_parentForm, username));
                         }
                         else if (role.Equals("Maintenance"))
                         {
-                            _parentForm.LoadPage(new MaintainanceDashboard(_parentForm, userID));
+                            _parentForm.LoadPage(new Maintainance.MaintainanceDashboard(_parentForm, userID));
                         }
                         else if (role.Equals("Student"))
                         {

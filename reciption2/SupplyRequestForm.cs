@@ -15,9 +15,9 @@ namespace Maintainance
 
         // matches your seed data
         private int CurrentStaffId;
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
 
-        public SupplyRequestForm(reciption2.Form1 parentForm, int currentStaffId)
+        public SupplyRequestForm(ARFMS.Form1 parentForm, int currentStaffId)
         {
             InitializeComponent();
             _parentForm = parentForm;

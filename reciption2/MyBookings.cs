@@ -15,7 +15,7 @@ namespace StudentRole
 {
     public partial class MyBookings : UserControl
     {
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
 
         public static class DB
         {
@@ -31,7 +31,7 @@ namespace StudentRole
         private int _studentID;
         private string _studentUserName;
 
-        public MyBookings(reciption2.Form1 parentForm, string name, int studentID)
+        public MyBookings(ARFMS.Form1 parentForm, string name, int studentID)
         {
             InitializeComponent();
             _parentForm = parentForm;

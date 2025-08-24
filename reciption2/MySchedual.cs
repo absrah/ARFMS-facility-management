@@ -11,7 +11,7 @@ namespace Maintainance
     {
         // connection string + who is the logged-in maintenance user
         private readonly string cs = @"Server=.;Database=ARFMS;Trusted_Connection=True;";
-        private reciption2.Form1 _parentPage;
+        private ARFMS.Form1 _parentPage;
         private readonly int currentStaffId;
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -27,7 +27,7 @@ namespace Maintainance
         }
 
 
-        public MyScheduleForm(reciption2.Form1 parentPage, int staffid)
+        public MyScheduleForm(ARFMS.Form1 parentPage, int staffid)
         {
             InitializeComponent();
             _parentPage = parentPage;

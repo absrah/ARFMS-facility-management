@@ -14,7 +14,7 @@ namespace StudentRole
 {
     public partial class SearchFacilities : UserControl
     {
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             
@@ -30,7 +30,7 @@ namespace StudentRole
         private readonly string _studentUserName;
 
         // If you want to know which student opened the form
-        public SearchFacilities(reciption2.Form1 parentForm, string name, int studentId)
+        public SearchFacilities(ARFMS.Form1 parentForm, string name, int studentId)
         {
             InitializeComponent();
             _parentForm = parentForm;

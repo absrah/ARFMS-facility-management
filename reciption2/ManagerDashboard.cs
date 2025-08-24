@@ -12,10 +12,10 @@ namespace Manager_assignment_
 {
     public partial class ManagerDashboard : UserControl
     {
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         SqlConnection connect = new SqlConnection(ConfigurationManager.ConnectionStrings["CS"].ToString());
 
-        public ManagerDashboard(reciption2.Form1 parentForm)
+        public ManagerDashboard(ARFMS.Form1 parentForm)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -66,7 +66,7 @@ namespace Manager_assignment_
 
         private void btnLogOut_Click(object sender, EventArgs e)
         {
-            _parentForm.LoadPage(new reciption2.LOG_IN(_parentForm));
+            _parentForm.LoadPage(new ARFMS.LOG_IN(_parentForm));
         }
     }
     public class Staff

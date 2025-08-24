@@ -1,6 +1,6 @@
 ﻿namespace reciption2
 {
-    partial class MainPage
+    partial class reciptionDashboard
     {
         /// <summary> 
         /// Required designer variable.
@@ -34,6 +34,7 @@
             label1 = new Label();
             name = new Label();
             label3 = new Label();
+            btnLogOut = new Button();
             SuspendLayout();
             // 
             // button4
@@ -99,17 +100,30 @@
             label3.TabIndex = 8;
             label3.Text = "Reception Page";
             // 
-            // MainPage
+            // btnLogOut
+            // 
+            btnLogOut.Font = new Font("Segoe UI", 14.25F);
+            btnLogOut.Location = new Point(320, 361);
+            btnLogOut.Name = "btnLogOut";
+            btnLogOut.Size = new Size(178, 39);
+            btnLogOut.TabIndex = 9;
+            btnLogOut.Text = "Log Out";
+            btnLogOut.UseVisualStyleBackColor = true;
+            btnLogOut.UseWaitCursor = true;
+            btnLogOut.Click += btnLogOut_Click;
+            // 
+            // reciptionDashboard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(btnLogOut);
             Controls.Add(label3);
             Controls.Add(name);
             Controls.Add(label1);
             Controls.Add(Feedback);
             Controls.Add(bookingbtn);
             Controls.Add(button4);
-            Name = "MainPage";
+            Name = "reciptionDashboard";
             Size = new Size(816, 489);
             Load += MainPage_Load;
             ResumeLayout(false);
@@ -123,5 +137,6 @@
         private Label label1;
         private Label name;
         private Label label3;
+        private Button btnLogOut;
     }
 }

@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace reciption2
 {
-    public partial class MainPage : UserControl
+    public partial class reciptionDashboard : UserControl
     {
-        private Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         private string _username;
-        public MainPage(Form1 parentForm, string username)
+        public reciptionDashboard(ARFMS.Form1 parentForm, string username)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -23,7 +23,7 @@ namespace reciption2
 
         private void MainPage_Load(object sender, EventArgs e)
         {
-            name.Text = "Welcome, " + _username;
+            name.Text = _username;
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -41,5 +41,9 @@ namespace reciption2
             _parentForm.LoadPage(new feedBack(_parentForm, _username));
         }
 
+        private void btnLogOut_Click(object sender, EventArgs e)
+        {
+            _parentForm.LoadPage(new ARFMS.LOG_IN(_parentForm));
+        }
     }
 }

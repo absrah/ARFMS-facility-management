@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36109.1 d17.14
+VisualStudioVersion = 17.14.36109.1
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "reciption2", "reciption2\reciption2.csproj", "{BEA3584F-2ED0-4484-A9CD-C07D2A7A4EA4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ARFMS", "reciption2\ARFMS.csproj", "{BEA3584F-2ED0-4484-A9CD-C07D2A7A4EA4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

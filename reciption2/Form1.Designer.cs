@@ -1,4 +1,4 @@
-﻿namespace reciption2
+﻿namespace ARFMS
 {
     partial class Form1
     {

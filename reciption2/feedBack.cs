@@ -16,10 +16,10 @@ namespace reciption2
     {
         SqlConnection connect;
         SqlCommand cmd;
-        private Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         private string _username;
 
-        public feedBack(Form1 parentForm, string username)
+        public feedBack(ARFMS.Form1 parentForm, string username)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -146,7 +146,7 @@ namespace reciption2
 
         private void button1_Click(object sender, EventArgs e)
         {
-            _parentForm.LoadPage(new MainPage(_parentForm, _username));
+            _parentForm.LoadPage(new reciptionDashboard(_parentForm, _username));
         }
 
     }

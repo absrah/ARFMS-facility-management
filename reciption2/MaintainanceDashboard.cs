@@ -7,9 +7,9 @@ namespace Maintainance
 {
     public partial class MaintainanceDashboard : UserControl
     {
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         private int _currentUserId; // Store the logged-in user's ID
-        public MaintainanceDashboard(reciption2.Form1 parentForm, int currentUserId)
+        public MaintainanceDashboard(ARFMS.Form1 parentForm, int currentUserId)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -19,7 +19,7 @@ namespace Maintainance
         // ====== Menu: Exit ======
         private void miExit_Click(object? sender, EventArgs e)
         {
-            _parentForm.LoadPage(new reciption2.LOG_IN(_parentForm));
+            _parentForm.LoadPage(new ARFMS.LOG_IN(_parentForm));
         }
 
         // ====== Menu: My Schedule ======
@@ -65,7 +65,7 @@ namespace Maintainance
          MessageBoxIcon.Question);
             if (result == DialogResult.Yes)
             {
-                _parentForm.LoadPage(new reciption2.LOG_IN(_parentForm));
+                _parentForm.LoadPage(new ARFMS.LOG_IN(_parentForm));
             }
 
         }

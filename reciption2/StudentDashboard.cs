@@ -18,7 +18,7 @@ namespace StudentRole
     {
         private StudentCtx _current;
         public readonly int _studentId;
-        private reciption2.Form1 _parentForm;
+        private ARFMS.Form1 _parentForm;
         public StudentDashboard()
         {
             InitializeComponent();
@@ -27,7 +27,7 @@ namespace StudentRole
         }
 
         // Constructor for logged in user
-        public StudentDashboard(reciption2.Form1 parentForm, string name, int userID)
+        public StudentDashboard(ARFMS.Form1 parentForm, string name, int userID)
         {
             InitializeComponent();
             _parentForm = parentForm;
@@ -70,7 +70,7 @@ namespace StudentRole
             );
             if (result == DialogResult.Yes)
             {
-                _parentForm.LoadPage(new reciption2.LOG_IN(_parentForm));
+                _parentForm.LoadPage(new ARFMS.LOG_IN(_parentForm));
             }
         }
 

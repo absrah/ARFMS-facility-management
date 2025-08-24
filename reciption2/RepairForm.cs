@@ -11,13 +11,13 @@ namespace Maintainance
     {
         private readonly string _cs = ConfigurationManager.ConnectionStrings["cs"].ConnectionString;
 
-        private reciption2.Form1 _parentPage;
+        private ARFMS.Form1 _parentPage;
         private int CurrentStaffId;
         private int? _selectedId = null;
 
 
 
-        public RepairForm(reciption2.Form1 parentPage, int StaffID)
+        public RepairForm(ARFMS.Form1 parentPage, int StaffID)
         {
             InitializeComponent();
             _parentPage = parentPage;

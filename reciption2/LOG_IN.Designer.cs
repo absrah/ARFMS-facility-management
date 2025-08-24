@@ -2,7 +2,7 @@
 using System.Xml.Linq;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace reciption2
+namespace ARFMS
 {
     partial class LOG_IN
     {
