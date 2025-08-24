@@ -55,7 +55,7 @@
             label1.Size = new Size(88, 25);
             label1.TabIndex = 1;
             label1.Text = "Booking";
-            label1.Click += label1_Click;
+            // label1.Click += label1_Click;
             // 
             // listView1
             // 

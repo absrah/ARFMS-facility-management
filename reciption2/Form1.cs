@@ -11,7 +11,7 @@ namespace reciption2
         public Form1()
         {
             InitializeComponent();
-            LoadPage(new MainPage(this));
+            LoadPage(new LOG_IN(this));
         }
 
         public void LoadPage(UserControl page)
