@@ -64,7 +64,7 @@
             // 
             // btnBook
             // 
-            btnBook.Location = new Point(360, 137);
+            btnBook.Location = new Point(421, 119);
             btnBook.Margin = new Padding(2, 1, 2, 1);
             btnBook.Name = "btnBook";
             btnBook.Size = new Size(137, 22);
@@ -74,10 +74,10 @@
             // 
             // btnBack
             // 
-            btnBack.Location = new Point(131, 137);
+            btnBack.Location = new Point(63, 119);
             btnBack.Margin = new Padding(2, 1, 2, 1);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(138, 22);
+            btnBack.Size = new Size(171, 22);
             btnBack.TabIndex = 4;
             btnBack.Text = "Back to dashboard";
             btnBack.UseVisualStyleBackColor = true;
@@ -86,43 +86,47 @@
             // 
             dgvFacilities.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvFacilities.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvFacilities.Location = new Point(58, 183);
+            dgvFacilities.Location = new Point(58, 164);
             dgvFacilities.Margin = new Padding(2, 1, 2, 1);
             dgvFacilities.Name = "dgvFacilities";
             dgvFacilities.ReadOnly = true;
             dgvFacilities.RowHeadersWidth = 82;
             dgvFacilities.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvFacilities.Size = new Size(697, 288);
+            dgvFacilities.Size = new Size(513, 141);
             dgvFacilities.TabIndex = 5;
             dgvFacilities.CellContentClick += dgvFacilities_CellContentClick;
             // 
             // lblsearch
             // 
             lblsearch.AutoSize = true;
-            lblsearch.Location = new Point(58, 22);
+            lblsearch.Font = new Font("Segoe UI", 16.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblsearch.Location = new Point(58, 13);
             lblsearch.Margin = new Padding(2, 0, 2, 0);
             lblsearch.Name = "lblsearch";
-            lblsearch.Size = new Size(90, 15);
+            lblsearch.Size = new Size(176, 30);
             lblsearch.TabIndex = 6;
             lblsearch.Text = "Search Facilities";
+            lblsearch.Click += lblsearch_Click;
             // 
             // lbluni
             // 
             lbluni.AutoSize = true;
-            lbluni.Location = new Point(58, 52);
+            lbluni.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbluni.Location = new Point(22, 51);
             lbluni.Margin = new Padding(2, 0, 2, 0);
             lbluni.Name = "lbluni";
-            lbluni.Size = new Size(65, 15);
+            lbluni.Size = new Size(96, 21);
             lbluni.TabIndex = 7;
             lbluni.Text = "University :";
             // 
             // lbltype
             // 
             lbltype.AutoSize = true;
-            lbltype.Location = new Point(302, 51);
+            lbltype.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbltype.Location = new Point(297, 48);
             lbltype.Margin = new Padding(2, 0, 2, 0);
             lbltype.Name = "lbltype";
-            lbltype.Size = new Size(37, 15);
+            lbltype.Size = new Size(54, 21);
             lbltype.TabIndex = 8;
             lbltype.Text = "Type :";
             // 
@@ -139,12 +143,13 @@
             // lbldate
             // 
             lbldate.AutoSize = true;
-            lbldate.Location = new Point(58, 87);
+            lbldate.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbldate.Location = new Point(22, 83);
             lbldate.Margin = new Padding(2, 0, 2, 0);
             lbldate.Name = "lbldate";
-            lbldate.Size = new Size(75, 15);
+            lbldate.Size = new Size(115, 21);
             lbldate.TabIndex = 10;
-            lbldate.Text = "Chose a date";
+            lbldate.Text = "Chose a date :";
             // 
             // datetime
             // 
@@ -171,7 +176,7 @@
             Controls.Add(cmbUni);
             Margin = new Padding(2, 1, 2, 1);
             Name = "SearchFacilities";
-            Size = new Size(816, 489);
+            Size = new Size(632, 342);
             Load += SearchFacilities_Load;
             ((System.ComponentModel.ISupportInitialize)dgvFacilities).EndInit();
             ResumeLayout(false);

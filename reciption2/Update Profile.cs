@@ -12,23 +12,55 @@ using System.Windows.Forms;
 
 namespace StudentRole
 {
-    public partial class Update_Profile : Form
+    public partial class Update_Profile : UserControl
     {
         private int _userID;
+        private string _userName;
+        private ARFMS.Form1 _parentPage;
 
-        public Update_Profile(int userID,string role)
+        public Update_Profile(ARFMS.Form1 parentPage, string username,int userID,string role)
         {
             InitializeComponent();
             _userID = userID;
+            _userName = username;
+            _parentPage = parentPage;
             this.btnSave.Click += new System.EventHandler(this.btnsave_Click);
             this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
             this.btnCancelu.Click += new System.EventHandler(this.btnCancelu_Click);
             this.btnbacku.Click += new System.EventHandler(this.btnbacku_Click);
+
+            foreach (Button btn in this.Controls.OfType<Button>())
+            {
+                btn.BackColor = Color.SteelBlue;
+                btn.ForeColor = Color.White;
+                btn.FlatStyle = FlatStyle.Flat;
+                btn.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+                btn.FlatAppearance.BorderSize = 0;
+                btn.Height = 40;
+                btn.Width = 120;
+
+                btn.MouseEnter += (s, e) => btn.BackColor = Color.DodgerBlue;
+                btn.MouseLeave += (s, e) => btn.BackColor = Color.SteelBlue;
+            }
+
+            foreach (var txt in this.Controls.OfType<TextBox>())
+            {
+                txt.Font = new Font("Segoe UI", 11, FontStyle.Regular);
+                txt.BorderStyle = BorderStyle.FixedSingle;
+                txt.BackColor = Color.White;
+            }
+
+            foreach (var lbl in this.Controls.OfType<Label>())
+            {
+                lbl.Font = new Font("Segoe UI", 11, FontStyle.Regular);
+                lbl.ForeColor = Color.Black;
+            }
         }
 
         private void Update_Profile_Load(object sender, EventArgs e)
         {
             LoadUserProfile();
+            this.BackColor=Color.LightBlue;
         }
 
         private void LoadUserProfile()
@@ -52,7 +84,7 @@ namespace StudentRole
                         else
                         {
                             MessageBox.Show("User not found!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                            this.Close();
+                            _parentPage.LoadPage(new StudentDashboard(_parentPage, _userName, _userID));
                         }
                     }
                 }
@@ -123,7 +155,7 @@ namespace StudentRole
         private void btnbacku_Click(object sender, EventArgs e)
         {
             // Go back to Dashboard
-            this.Close();
+            _parentPage.LoadPage(new StudentDashboard(_parentPage, _userName, _userID));
         }
 
         private void SaveProfile()
@@ -154,7 +186,7 @@ namespace StudentRole
 
         private void btnCancelu_Click(object sender, EventArgs e)
         {
-            this.Close(); // discard changes
+            _parentPage.LoadPage(new StudentDashboard(_parentPage, _userName, _userID));
         }
 
         private void btnReset_Click(object sender, EventArgs e)

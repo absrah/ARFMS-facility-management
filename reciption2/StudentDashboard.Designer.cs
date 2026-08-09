@@ -40,29 +40,28 @@
             // lblWelcome
             // 
             lblWelcome.AutoSize = true;
-            lblWelcome.Location = new Point(33, 31);
-            lblWelcome.Margin = new Padding(2, 0, 2, 0);
+            lblWelcome.Font = new Font("Segoe UI", 16.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblWelcome.Location = new Point(61, 66);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(57, 15);
+            lblWelcome.Size = new Size(211, 59);
             lblWelcome.TabIndex = 0;
             lblWelcome.Text = "Welcome";
             // 
             // lblTitle
             // 
             lblTitle.AutoSize = true;
-            lblTitle.Location = new Point(193, 31);
-            lblTitle.Margin = new Padding(2, 0, 2, 0);
+            lblTitle.Font = new Font("Segoe UI", 16.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitle.Location = new Point(358, 66);
             lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(38, 15);
+            lblTitle.Size = new Size(147, 59);
             lblTitle.TabIndex = 1;
             lblTitle.Text = "label2";
             // 
             // btnSearchFacilities
             // 
-            btnSearchFacilities.Location = new Point(199, 327);
-            btnSearchFacilities.Margin = new Padding(2, 1, 2, 1);
+            btnSearchFacilities.Location = new Point(163, 436);
             btnSearchFacilities.Name = "btnSearchFacilities";
-            btnSearchFacilities.Size = new Size(113, 22);
+            btnSearchFacilities.Size = new Size(210, 46);
             btnSearchFacilities.TabIndex = 2;
             btnSearchFacilities.Text = "Search facilities";
             btnSearchFacilities.UseVisualStyleBackColor = true;
@@ -70,10 +69,9 @@
             // 
             // btnMyBookings
             // 
-            btnMyBookings.Location = new Point(519, 327);
-            btnMyBookings.Margin = new Padding(2, 1, 2, 1);
+            btnMyBookings.Location = new Point(758, 436);
             btnMyBookings.Name = "btnMyBookings";
-            btnMyBookings.Size = new Size(102, 22);
+            btnMyBookings.Size = new Size(189, 46);
             btnMyBookings.TabIndex = 3;
             btnMyBookings.Text = "My Booking";
             btnMyBookings.UseVisualStyleBackColor = true;
@@ -81,10 +79,9 @@
             // 
             // btnReview
             // 
-            btnReview.Location = new Point(519, 374);
-            btnReview.Margin = new Padding(2, 1, 2, 1);
+            btnReview.Location = new Point(758, 535);
             btnReview.Name = "btnReview";
-            btnReview.Size = new Size(102, 22);
+            btnReview.Size = new Size(189, 46);
             btnReview.TabIndex = 4;
             btnReview.Text = "Submit Review";
             btnReview.UseVisualStyleBackColor = true;
@@ -92,10 +89,9 @@
             // 
             // btnProfile
             // 
-            btnProfile.Location = new Point(199, 374);
-            btnProfile.Margin = new Padding(2, 1, 2, 1);
+            btnProfile.Location = new Point(163, 535);
             btnProfile.Name = "btnProfile";
-            btnProfile.Size = new Size(113, 22);
+            btnProfile.Size = new Size(210, 46);
             btnProfile.TabIndex = 5;
             btnProfile.Text = "Update Profile ";
             btnProfile.UseVisualStyleBackColor = true;
@@ -103,10 +99,9 @@
             // 
             // btnLogout
             // 
-            btnLogout.Location = new Point(367, 406);
-            btnLogout.Margin = new Padding(2, 1, 2, 1);
+            btnLogout.Location = new Point(476, 603);
             btnLogout.Name = "btnLogout";
-            btnLogout.Size = new Size(94, 22);
+            btnLogout.Size = new Size(174, 46);
             btnLogout.TabIndex = 6;
             btnLogout.Text = "Log out";
             btnLogout.UseVisualStyleBackColor = true;
@@ -114,8 +109,9 @@
             // 
             // StudentDashboard
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1174, 729);
             Controls.Add(btnLogout);
             Controls.Add(btnProfile);
             Controls.Add(btnReview);
@@ -123,9 +119,9 @@
             Controls.Add(btnSearchFacilities);
             Controls.Add(lblTitle);
             Controls.Add(lblWelcome);
-            Margin = new Padding(2, 1, 2, 1);
             Name = "StudentDashboard";
-            Size = new Size(816, 489);
+            // StartPosition = FormStartPosition.CenterScreen;
+            Text = "StudentDashboard";
             Load += StudentDashboard_Load;
             ResumeLayout(false);
             PerformLayout();

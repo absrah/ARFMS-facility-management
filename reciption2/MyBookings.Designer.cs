@@ -43,20 +43,19 @@
             // lblstudent
             // 
             lblstudent.AutoSize = true;
-            lblstudent.Location = new Point(140, 111);
-            lblstudent.Margin = new Padding(2, 0, 2, 0);
+            lblstudent.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblstudent.Location = new Point(93, 78);
             lblstudent.Name = "lblstudent";
-            lblstudent.Size = new Size(54, 15);
+            lblstudent.Size = new Size(146, 45);
             lblstudent.TabIndex = 0;
             lblstudent.Text = "Student :";
             lblstudent.Click += lblstudent_Click;
             // 
             // btndelete
             // 
-            btndelete.Location = new Point(482, 353);
-            btndelete.Margin = new Padding(2, 1, 2, 1);
+            btndelete.Location = new Point(711, 596);
             btndelete.Name = "btndelete";
-            btndelete.Size = new Size(108, 23);
+            btndelete.Size = new Size(200, 50);
             btndelete.TabIndex = 2;
             btndelete.Text = "Delete Booking";
             btndelete.UseVisualStyleBackColor = true;
@@ -64,10 +63,9 @@
             // 
             // btnView
             // 
-            btnView.Location = new Point(170, 378);
-            btnView.Margin = new Padding(2, 1, 2, 1);
+            btnView.Location = new Point(274, 652);
             btnView.Name = "btnView";
-            btnView.Size = new Size(108, 23);
+            btnView.Size = new Size(200, 50);
             btnView.TabIndex = 3;
             btnView.Text = "View Details";
             btnView.UseVisualStyleBackColor = true;
@@ -76,32 +74,29 @@
             // dgvMyBookings
             // 
             dgvMyBookings.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvMyBookings.Location = new Point(149, 145);
-            dgvMyBookings.Margin = new Padding(2, 1, 2, 1);
+            dgvMyBookings.Location = new Point(93, 152);
             dgvMyBookings.Name = "dgvMyBookings";
             dgvMyBookings.RowHeadersWidth = 82;
-            dgvMyBookings.Size = new Size(505, 197);
+            dgvMyBookings.Size = new Size(937, 420);
             dgvMyBookings.TabIndex = 4;
             dgvMyBookings.CellContentClick += dgvMyBookings_CellContentClick;
             // 
             // lblmyTitle
             // 
             lblmyTitle.AutoSize = true;
-            lblmyTitle.Font = new Font("Segoe UI", 13.875F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblmyTitle.Location = new Point(130, 78);
-            lblmyTitle.Margin = new Padding(2, 0, 2, 0);
+            lblmyTitle.Font = new Font("Segoe UI", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblmyTitle.Location = new Point(57, 9);
             lblmyTitle.Name = "lblmyTitle";
-            lblmyTitle.Size = new Size(112, 25);
+            lblmyTitle.Size = new Size(234, 50);
             lblmyTitle.TabIndex = 5;
             lblmyTitle.Text = "My Booking";
             lblmyTitle.Click += lblmyTitle_Click;
             // 
             // btnEdit
             // 
-            btnEdit.Location = new Point(192, 353);
-            btnEdit.Margin = new Padding(2, 1, 2, 1);
+            btnEdit.Location = new Point(173, 596);
             btnEdit.Name = "btnEdit";
-            btnEdit.Size = new Size(108, 23);
+            btnEdit.Size = new Size(200, 50);
             btnEdit.TabIndex = 6;
             btnEdit.Text = "Edit Booking";
             btnEdit.UseVisualStyleBackColor = true;
@@ -109,10 +104,9 @@
             // 
             // btnPay
             // 
-            btnPay.Location = new Point(352, 378);
-            btnPay.Margin = new Padding(2, 1, 2, 1);
+            btnPay.Location = new Point(594, 652);
             btnPay.Name = "btnPay";
-            btnPay.Size = new Size(108, 23);
+            btnPay.Size = new Size(200, 50);
             btnPay.TabIndex = 7;
             btnPay.Text = "Pay";
             btnPay.UseVisualStyleBackColor = true;
@@ -120,10 +114,9 @@
             // 
             // btnRefresh
             // 
-            btnRefresh.Location = new Point(553, 102);
-            btnRefresh.Margin = new Padding(2, 1, 2, 1);
+            btnRefresh.Location = new Point(843, 60);
             btnRefresh.Name = "btnRefresh";
-            btnRefresh.Size = new Size(108, 23);
+            btnRefresh.Size = new Size(200, 50);
             btnRefresh.TabIndex = 8;
             btnRefresh.Text = "Refresh";
             btnRefresh.UseVisualStyleBackColor = true;
@@ -131,10 +124,9 @@
             // 
             // btnbackk
             // 
-            btnbackk.Location = new Point(515, 378);
-            btnbackk.Margin = new Padding(2, 1, 2, 1);
+            btnbackk.Location = new Point(843, 652);
             btnbackk.Name = "btnbackk";
-            btnbackk.Size = new Size(126, 22);
+            btnbackk.Size = new Size(279, 46);
             btnbackk.TabIndex = 9;
             btnbackk.Text = "back to dashboard";
             btnbackk.UseVisualStyleBackColor = true;
@@ -142,8 +134,9 @@
             // 
             // MyBookings
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1174, 729);
             Controls.Add(btnbackk);
             Controls.Add(btnRefresh);
             Controls.Add(btnPay);
@@ -153,9 +146,9 @@
             Controls.Add(btnView);
             Controls.Add(btndelete);
             Controls.Add(lblstudent);
-            Margin = new Padding(2, 1, 2, 1);
             Name = "MyBookings";
-            Size = new Size(816, 489);
+            // StartPosition = FormStartPosition.CenterScreen;
+            Text = "MyBookings";
             Load += MyBookings_Load;
             ((System.ComponentModel.ISupportInitialize)dgvMyBookings).EndInit();
             ResumeLayout(false);

@@ -9,14 +9,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+
 
 namespace StudentRole
 {
     public partial class MyBookings : UserControl
     {
-        private ARFMS.Form1 _parentForm;
-
         public static class DB
         {
             public static SqlConnection Open()
@@ -28,15 +26,16 @@ namespace StudentRole
             }
         }
 
+        private ARFMS.Form1 _parentPage;
         private int _studentID;
-        private string _studentUserName;
+        private string _studentName;
 
-        public MyBookings(ARFMS.Form1 parentForm, string name, int studentID)
+        public MyBookings(ARFMS.Form1 parentPage, string studentName, int studentID)
         {
             InitializeComponent();
-            _parentForm = parentForm;
             _studentID = studentID;
-            _studentUserName = name;
+            _studentName = studentName;
+            _parentPage = parentPage;
 
 
             btndelete.Click += btndelete_Click;
@@ -45,6 +44,22 @@ namespace StudentRole
             btnPay.Click += btnPay_Click;
             btnRefresh.Click += btnRefresh_Click;
             btnbackk.Click += btnbackk_Click;
+            lblstudent.ForeColor = Color.Black;
+
+            foreach (Button btn in this.Controls.OfType<Button>())
+            {
+                btn.BackColor = Color.SteelBlue;
+                btn.ForeColor = Color.White;
+                btn.FlatStyle = FlatStyle.Flat;
+                btn.Font = new Font("Segoe UI", 8, FontStyle.Bold);
+                btn.FlatAppearance.BorderSize = 0;
+                btn.Height = 40;
+                btn.Width = 190;
+
+                btn.MouseEnter += (s, e) => btn.BackColor = Color.DodgerBlue;
+                btn.MouseLeave += (s, e) => btn.BackColor = Color.SteelBlue;
+            }
+
         }
 
         private void MyBookings_Load(object sender, EventArgs e)
@@ -52,7 +67,7 @@ namespace StudentRole
             LoadStudentInfo();
             LoadBookings();
             SetupDataGridView();
-
+            this.BackColor = Color.LightBlue;
             dgvMyBookings.SelectionChanged += dgvMyBookings_SelectionChanged;
             UpdateButtonStates();
         }
@@ -235,9 +250,10 @@ namespace StudentRole
 
             var row = dgvMyBookings.SelectedRows[0];
             int bookingID = Convert.ToInt32(row.Cells["bookingID"].Value);
+            DateTime bookingDate = Convert.ToDateTime(row.Cells["Date"].Value);
+
             string status = row.Cells["Status"].Value?.ToString().ToLower() ?? "";
             string paymentStatus = row.Cells["Payment Status"].Value?.ToString().ToLower() ?? "";
-            DateTime bookingDate = Convert.ToDateTime(row.Cells["Date"].Value);
 
             if (status != "pending" || paymentStatus != "none paid" || bookingDate < DateTime.Today)
             {
@@ -245,20 +261,12 @@ namespace StudentRole
                 return;
             }
 
-            // Example edit: push date forward 1 day
-            DateTime newDate = bookingDate.AddDays(1);
-
-            using (var cn = DB.Open())
-            using (var cmd = new SqlCommand(
-                "UPDATE booking SET bookingDate = @date WHERE bookingID = @id", cn))
+            // Open EditBooking form
+            EditBooking editForm = new EditBooking(bookingID);
+            if (editForm.ShowDialog() == DialogResult.OK)
             {
-                cmd.Parameters.AddWithValue("@id", bookingID);
-                cmd.Parameters.AddWithValue("@date", newDate);
-                cmd.ExecuteNonQuery();
+                LoadBookings(); // Refresh after editing
             }
-
-            MessageBox.Show("Booking updated. New date: " + newDate.ToShortDateString());
-            LoadBookings();
         }
 
         private void btnPay_Click(object sender, EventArgs e)
@@ -304,14 +312,9 @@ namespace StudentRole
             }
         }
 
-        private void btnBack_Click(object sender, EventArgs e)
-        {
-            //this.Close();
-        }
-
         private void btnbackk_Click(object sender, EventArgs e)
         {
-            _parentForm.LoadPage(new StudentDashboard(_parentForm, _studentUserName, _studentID));
+            _parentPage.LoadPage(new StudentDashboard(_parentPage, _studentName, _studentID));
         }
         private void lblstudent_Click(object sender, EventArgs e)
         {

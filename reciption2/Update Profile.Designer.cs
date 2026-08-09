@@ -48,125 +48,140 @@
             // lblNamef
             // 
             lblNamef.AutoSize = true;
-            lblNamef.Location = new Point(58, 146);
+            lblNamef.Location = new Point(31, 68);
+            lblNamef.Margin = new Padding(2, 0, 2, 0);
             lblNamef.Name = "lblNamef";
-            lblNamef.Size = new Size(135, 32);
+            lblNamef.Size = new Size(67, 15);
             lblNamef.TabIndex = 0;
             lblNamef.Text = "Full Name :";
             // 
             // lblEmail
             // 
             lblEmail.AutoSize = true;
-            lblEmail.Location = new Point(71, 225);
+            lblEmail.Location = new Point(38, 105);
+            lblEmail.Margin = new Padding(2, 0, 2, 0);
             lblEmail.Name = "lblEmail";
-            lblEmail.Size = new Size(83, 32);
+            lblEmail.Size = new Size(42, 15);
             lblEmail.TabIndex = 1;
             lblEmail.Text = "Email :";
             // 
             // lblPhone
             // 
             lblPhone.AutoSize = true;
-            lblPhone.Location = new Point(71, 274);
+            lblPhone.Location = new Point(38, 128);
+            lblPhone.Margin = new Padding(2, 0, 2, 0);
             lblPhone.Name = "lblPhone";
-            lblPhone.Size = new Size(94, 32);
+            lblPhone.Size = new Size(47, 15);
             lblPhone.TabIndex = 2;
             lblPhone.Text = "Phone :";
             // 
             // lblIDu
             // 
             lblIDu.AutoSize = true;
-            lblIDu.Location = new Point(71, 78);
+            lblIDu.Location = new Point(38, 37);
+            lblIDu.Margin = new Padding(2, 0, 2, 0);
             lblIDu.Name = "lblIDu";
-            lblIDu.Size = new Size(132, 32);
+            lblIDu.Size = new Size(65, 15);
             lblIDu.TabIndex = 3;
             lblIDu.Text = "StudentID :";
             // 
             // lblPassword
             // 
             lblPassword.AutoSize = true;
-            lblPassword.Location = new Point(70, 333);
+            lblPassword.Location = new Point(38, 156);
+            lblPassword.Margin = new Padding(2, 0, 2, 0);
             lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(123, 32);
+            lblPassword.Size = new Size(63, 15);
             lblPassword.TabIndex = 4;
             lblPassword.Text = "Password :";
             // 
             // lblTitleu
             // 
             lblTitleu.AutoSize = true;
-            lblTitleu.Location = new Point(321, 23);
+            lblTitleu.Location = new Point(173, 11);
+            lblTitleu.Margin = new Padding(2, 0, 2, 0);
             lblTitleu.Name = "lblTitleu";
-            lblTitleu.Size = new Size(173, 32);
+            lblTitleu.Size = new Size(85, 15);
             lblTitleu.TabIndex = 5;
             lblTitleu.Text = "Update Profile ";
             // 
             // txtEmail
             // 
-            txtEmail.Location = new Point(330, 218);
+            txtEmail.Location = new Point(178, 102);
+            txtEmail.Margin = new Padding(2, 1, 2, 1);
             txtEmail.Name = "txtEmail";
-            txtEmail.Size = new Size(327, 39);
+            txtEmail.Size = new Size(178, 23);
             txtEmail.TabIndex = 7;
             // 
             // txtName
             // 
-            txtName.Location = new Point(330, 143);
+            txtName.Location = new Point(178, 67);
+            txtName.Margin = new Padding(2, 1, 2, 1);
             txtName.Name = "txtName";
-            txtName.Size = new Size(327, 39);
+            txtName.Size = new Size(178, 23);
             txtName.TabIndex = 8;
             // 
             // txtPhone
             // 
-            txtPhone.Location = new Point(330, 274);
+            txtPhone.Location = new Point(178, 128);
+            txtPhone.Margin = new Padding(2, 1, 2, 1);
             txtPhone.Name = "txtPhone";
-            txtPhone.Size = new Size(327, 39);
+            txtPhone.Size = new Size(178, 23);
             txtPhone.TabIndex = 9;
             // 
             // txtIDu
             // 
-            txtIDu.Location = new Point(330, 78);
+            txtIDu.Location = new Point(178, 37);
+            txtIDu.Margin = new Padding(2, 1, 2, 1);
             txtIDu.Name = "txtIDu";
             txtIDu.ReadOnly = true;
-            txtIDu.Size = new Size(327, 39);
+            txtIDu.Size = new Size(178, 23);
             txtIDu.TabIndex = 10;
             // 
             // txtPassword
             // 
-            txtPassword.Location = new Point(330, 330);
+            txtPassword.Location = new Point(178, 155);
+            txtPassword.Margin = new Padding(2, 1, 2, 1);
             txtPassword.Name = "txtPassword";
-            txtPassword.Size = new Size(327, 39);
+            txtPassword.Size = new Size(178, 23);
             txtPassword.TabIndex = 11;
             // 
             // btnSave
             // 
-            btnSave.Location = new Point(97, 633);
+            btnSave.Location = new Point(52, 297);
+            btnSave.Margin = new Padding(2, 1, 2, 1);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(150, 46);
+            btnSave.Size = new Size(81, 22);
             btnSave.TabIndex = 12;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = true;
             // 
             // btnCancelu
             // 
-            btnCancelu.Location = new Point(553, 633);
+            btnCancelu.Location = new Point(298, 297);
+            btnCancelu.Margin = new Padding(2, 1, 2, 1);
             btnCancelu.Name = "btnCancelu";
-            btnCancelu.Size = new Size(150, 46);
+            btnCancelu.Size = new Size(81, 22);
             btnCancelu.TabIndex = 13;
             btnCancelu.Text = "Cancel";
             btnCancelu.UseVisualStyleBackColor = true;
             // 
             // btnReset
             // 
-            btnReset.Location = new Point(312, 633);
+            btnReset.Location = new Point(168, 297);
+            btnReset.Margin = new Padding(2, 1, 2, 1);
             btnReset.Name = "btnReset";
-            btnReset.Size = new Size(150, 46);
+            btnReset.Size = new Size(81, 22);
             btnReset.TabIndex = 15;
             btnReset.Text = "Reset";
             btnReset.UseVisualStyleBackColor = true;
             // 
             // btnbacku
             // 
-            btnbacku.Location = new Point(773, 633);
+            btnbacku.Location = new Point(416, 297);
+            btnbacku.Margin = new Padding(2, 1, 2, 1);
             btnbacku.Name = "btnbacku";
-            btnbacku.Size = new Size(230, 46);
+            btnbacku.Size = new Size(187, 22);
             btnbacku.TabIndex = 16;
             btnbacku.Text = "Back to dashboard";
             btnbacku.UseVisualStyleBackColor = true;
@@ -174,9 +189,8 @@
             // 
             // Update_Profile
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1174, 729);
             Controls.Add(btnbacku);
             Controls.Add(btnReset);
             Controls.Add(btnCancelu);
@@ -192,8 +206,9 @@
             Controls.Add(lblPhone);
             Controls.Add(lblEmail);
             Controls.Add(lblNamef);
+            Margin = new Padding(2, 1, 2, 1);
             Name = "Update_Profile";
-            Text = "Update_Profile";
+            Size = new Size(632, 342);
             Load += Update_Profile_Load;
             ResumeLayout(false);
             PerformLayout();

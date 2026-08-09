@@ -1,5 +1,4 @@
 ﻿
-using reciption2;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -14,10 +13,9 @@ namespace StudentRole
 {
     public partial class SearchFacilities : UserControl
     {
-        private ARFMS.Form1 _parentForm;
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
-            
+            // TODO:
         }
         private void dgvFacilities_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
@@ -27,19 +25,40 @@ namespace StudentRole
 
         // optional: keep who is logged in
         private readonly int _studentId;
-        private readonly string _studentUserName;
+        private readonly string _studentName;
+        private ARFMS.Form1 _parentPage;
 
         // If you want to know which student opened the form
-        public SearchFacilities(ARFMS.Form1 parentForm, string name, int studentId)
+        public SearchFacilities(ARFMS.Form1 parentPage, string studentName, int studentId)
         {
             InitializeComponent();
-            _parentForm = parentForm;
             _studentId = studentId;
-            _studentUserName = name;
+            _studentName = studentName;
+            lblsearch.Font = new Font("Segoe UI", 16, FontStyle.Bold);
+            lblsearch.ForeColor = Color.DarkSlateBlue;
+
+            _parentPage = parentPage;
 
             WireEvents();
             PrepGrid();
-            
+            foreach (Button btn in this.Controls.OfType<Button>())
+            {
+                btn.BackColor = Color.SteelBlue;
+                btn.ForeColor = Color.White;
+                btn.FlatStyle = FlatStyle.Flat;
+                btn.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+                btn.FlatAppearance.BorderSize = 0;
+
+                btn.MouseEnter += (s, e) => btn.BackColor = Color.MidnightBlue;
+                btn.MouseLeave += (s, e) => btn.BackColor = Color.SteelBlue;
+            }
+            dgvFacilities.BackgroundColor = Color.White;
+            dgvFacilities.DefaultCellStyle.BackColor = Color.White;
+            dgvFacilities.DefaultCellStyle.ForeColor = Color.Black;
+            dgvFacilities.DefaultCellStyle.Font = new Font("Segoe UI", 10);
+            dgvFacilities.ColumnHeadersDefaultCellStyle.BackColor = Color.DarkSlateBlue;
+            dgvFacilities.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            dgvFacilities.EnableHeadersVisualStyles = false;
         }
 
         // If you don't want/need the student id, also keep the default ctor:
@@ -70,6 +89,7 @@ namespace StudentRole
         {
             LoadFilters();
             LoadFacilities(null, null);
+            this.BackColor = Color.LightBlue;
         }
 
 
@@ -87,7 +107,7 @@ namespace StudentRole
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            _parentForm.LoadPage(new StudentDashboard(_parentForm, _studentUserName, _studentId));
+            _parentPage.LoadPage(new StudentDashboard(_parentPage, _studentName, _studentId));
         }
 
         private void btnBook_Click(object sender, EventArgs e)
@@ -277,6 +297,12 @@ namespace StudentRole
         private void cmbType_SelectedIndexChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void lblsearch_Click(object sender, EventArgs e)
+        {
+            lblsearch.Font = new Font("Segoe UI", 16, FontStyle.Bold);
+            lblsearch.ForeColor = Color.DarkSlateBlue;
         }
     }
 }
